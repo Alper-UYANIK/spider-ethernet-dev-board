@@ -1,6 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36617885/README.md)
-<div align="center">
-
 # 🕷️ SPIDER
 
 ### Open-source 6-layer Ethernet development board · STM32H723 · KiCad
