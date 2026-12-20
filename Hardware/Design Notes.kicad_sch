@@ -1,0 +1,443 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "9b9ac533-6cab-4f06-b2a3-99f8076e89e2")
+	(paper "A4")
+	(title_block
+		(title "Ethernet Development Board")
+		(date "2026-02-01")
+		(rev "1.0.0")
+		(company "BitOfElectronics")
+		(comment 1 "Design Notes")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 86.106 43.688)
+		(end 145.288 48.26)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 240 240 240 1)
+		)
+		(uuid 02f7cf16-97c8-49c8-8cc9-b142483d6361)
+	)
+	(rectangle
+		(start 218.186 103.378)
+		(end 277.368 156.21)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 238 242 247 1)
+		)
+		(uuid 060fbb7e-61dc-4724-82fe-a8e415ead6f9)
+	)
+	(rectangle
+		(start 152.146 43.688)
+		(end 211.328 48.26)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 240 240 240 1)
+		)
+		(uuid 0b72aa69-af40-4a1d-93a7-c7cb9ec7ae64)
+	)
+	(rectangle
+		(start 152.146 103.378)
+		(end 211.328 156.21)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 238 242 247 1)
+		)
+		(uuid 0f7043d3-7fd4-457b-8422-3cb0f5f03f17)
+	)
+	(rectangle
+		(start 20.066 103.378)
+		(end 79.248 107.95)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 240 240 240 1)
+		)
+		(uuid 149f55f5-d659-4aae-ab49-c553cf00c49d)
+	)
+	(rectangle
+		(start 86.106 103.378)
+		(end 145.288 107.95)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 240 240 240 1)
+		)
+		(uuid 6eda6b68-3b3f-4ff2-84ac-eb479124cb42)
+	)
+	(rectangle
+		(start 218.186 43.688)
+		(end 277.368 96.52)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 238 242 247 1)
+		)
+		(uuid 84a3c34b-1aec-4141-a80b-d601ca0c0b54)
+	)
+	(rectangle
+		(start 152.146 103.378)
+		(end 211.328 107.95)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 240 240 240 1)
+		)
+		(uuid 8c5e4253-0391-40f2-a67b-b88040631aab)
+	)
+	(rectangle
+		(start 218.186 43.688)
+		(end 277.368 48.26)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 240 240 240 1)
+		)
+		(uuid 989584b9-4e3b-4204-8e1e-8941c8f3c042)
+	)
+	(rectangle
+		(start 152.146 43.688)
+		(end 211.328 96.52)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 238 242 247 1)
+		)
+		(uuid a618e3f6-0815-4671-8244-6383522b2c90)
+	)
+	(rectangle
+		(start 86.106 43.688)
+		(end 145.288 96.52)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 238 242 247 1)
+		)
+		(uuid a9b3d977-565e-4ba6-a752-7429c3670ccc)
+	)
+	(rectangle
+		(start 20.066 103.378)
+		(end 79.248 156.21)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 238 242 247 1)
+		)
+		(uuid b62584b2-396e-4d0c-9705-14ef5afe782b)
+	)
+	(rectangle
+		(start 218.186 103.378)
+		(end 277.368 107.95)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 240 240 240 1)
+		)
+		(uuid d1ac1f61-8c8f-42ef-aa2e-4d6a04f92c3f)
+	)
+	(rectangle
+		(start 86.106 103.378)
+		(end 145.288 156.21)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 238 242 247 1)
+		)
+		(uuid ee814616-17ca-494d-a071-dcd4cdf084e9)
+	)
+	(rectangle
+		(start 20.066 43.688)
+		(end 79.248 96.52)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 238 242 247 1)
+		)
+		(uuid f441b7d3-c5d0-4269-9014-269fab0f5ce8)
+	)
+	(rectangle
+		(start 20.066 43.688)
+		(end 79.248 48.26)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 70 70 70 1)
+		)
+		(fill
+			(type color)
+			(color 240 240 240 1)
+		)
+		(uuid fd3e2058-76af-4eeb-94d3-c2033dc4fb39)
+	)
+	(text "Memories"
+		(exclude_from_sim no)
+		(at 220.218 46.482 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+				(color 219 46 11 1)
+			)
+			(justify left)
+		)
+		(uuid "000caff9-87e8-4a2f-a4fc-ed3a01c06bf1")
+	)
+	(text "This page shows the environmental and audio sensors connected to \nthe MCU.\n\nThe SGP40 is a VOC (volatile organic compound) sensor used for \nmeasuring indoor air quality. It communicates with the MCU \nover the I²C interface.\n\nThe BME280 is an environmental sensor that measures temperature,\nhumidity, and atmospheric pressure. It also communicates over \nthe I²C bus.\n\nThe MP34DT05TR is a digital MEMS microphone used for audio input.\nIt provides a PDM digital output that is connected to the MCU for\naudio processing."
+		(exclude_from_sim no)
+		(at 21.082 125.222 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "05d2e534-be9b-480e-add9-13e81a0b3c32")
+	)
+	(text "This page shows the STM32 miscellaneous circuitry,\nincluding the decoupling capacitors, 16 MHz crystal,\ndebug header, boot and reset controls, and mounting\nholes.\n\nThe decoupling capacitors are placed close to the MCU\npower pins to improve local supply stability.\n\nThe 16 MHz crystal provides the main clock source for\nthe MCU and is connected with its load capacitors.\n\nThe 2x4 2.54 mm debug header provides access to the\nprogramming and debugging interface.\n\nThe BOOT and NRST push buttons, along with the boot\njumper, are used for reset and startup mode selection.\n\nThe mounting holes are provided for mechanical\nfixing of the board."
+		(exclude_from_sim no)
+		(at 87.63 130.175 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "0d3c658e-afb6-4ddb-a4ec-23ba38f02e20")
+	)
+	(text "Block Diagram"
+		(exclude_from_sim no)
+		(at 22.098 46.482 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+				(color 219 46 11 1)
+			)
+			(justify left)
+		)
+		(uuid "10ead8fc-bbe5-4816-8184-8101a42cddef")
+	)
+	(text "This page consists of a simplified block diagram of the overall project.\nCommunication interfaces and power paths are shown as arrows \nbetween blocks."
+		(exclude_from_sim no)
+		(at 21.082 53.848 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.1588)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "46eeca34-c0e3-40e8-971d-170809bdbd3c")
+	)
+	(text "STM32 Misc."
+		(exclude_from_sim no)
+		(at 88.138 106.172 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+				(color 219 46 11 1)
+			)
+			(justify left)
+		)
+		(uuid "4df7d475-d9f0-433b-a3c6-50991384ca32")
+	)
+	(text "Design Notes\n"
+		(exclude_from_sim no)
+		(at 15.24 20.32 0)
+		(effects
+			(font
+				(size 6 6)
+				(thickness 1.2)
+				(bold yes)
+				(color 219 46 11 1)
+			)
+			(justify left)
+		)
+		(uuid "786a560f-48af-4e41-946b-ecb208553484")
+	)
+	(text "This page shows the external memories: the SD-Card connector,\nW25Q128JV QSPI flash, and ESP32 PSRAM.\n\nThe SD-Card connector uses a 4-bit SDIO interface with\n33 Ω series resistors and a card detect (DET) pin.\nSDIO signals should be routed as ~50 Ω single-ended\ntraces and length matched within ±100 mil.\n\nThe W25Q128JV QSPI flash provides 16 MB of storage\nand supports clock speeds up to 133 MHz. QSPI\nsignals use the same 33 Ω series termination and\nshould be routed as ~50 Ω traces.\n\nThe ESP32 PSRAM provides 8 MB of external memory\nand should be routed similarly to the QSPI flash.\n\nAll memory interface traces should be kept as short\nas possible (preferably shorter than 100 mm)."
+		(exclude_from_sim no)
+		(at 219.202 69.85 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "7add53e9-62ca-4c57-af43-6fdfa7c85978")
+	)
+	(text "USB & Power"
+		(exclude_from_sim no)
+		(at 88.138 46.482 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+				(color 219 46 11 1)
+			)
+			(justify left)
+		)
+		(uuid "7e82dd94-3d32-4268-8ef5-8200509ee5a5")
+	)
+	(text "This page shows the STM32 pinout and its connections\nto external peripherals using global labels.\n\nAll MCU pins are connected to the related peripherals\nsuch as Ethernet, USB, SDIO, QSPI, and sensors through\nlabeled nets for clarity.\n\nThree user LEDs are connected to GPIO pins for\nstatus indication and basic output control.\n\nTwo user buttons are connected to GPIO pins and\ncan be used for user input and interaction.\n\nAn SPI connector is provided for connecting a display\nor other SPI-based peripherals.\n\nAn I2C/UART connector is available for external\ncommunication and debugging purposes."
+		(exclude_from_sim no)
+		(at 154.305 129.54 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "9d13bb51-53cb-4dfe-8328-74e40b7a47d7")
+	)
+	(text "Sensors"
+		(exclude_from_sim no)
+		(at 22.098 106.172 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+				(color 219 46 11 1)
+			)
+			(justify left)
+		)
+		(uuid "b792839d-b164-413a-9357-b318c1878665")
+	)
+	(text "This page contains the USB Type-C interface and the main power input\ncircuitry. The USB Full-Speed data lines (D+ and D−) are routed as a\n90 Ω differential pair to maintain proper impedance matching.\n\nThe CC1 and CC2 pins are connected to ground through pull-down\nresistors to configure the board as a USB device.\n\nESD protection for the USB data lines is provided by a TVS diode\narray. The VBUS input is filtered using a π-filter to reduce noise\nand transients before feeding the LDO regulator.\n\nThe LDO generates the 3.3 V rail and was selected for its ability\nto tolerate voltage sags on VBUS.\n\nA green LED indicates when the 3.3 V power rail is present."
+		(exclude_from_sim no)
+		(at 87.122 66.548 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "d3a34ba7-b01c-4704-86cf-fb177a3142c8")
+	)
+	(text "This page shows the LAN8742A PHY and its RMII interface to the MCU,\nthe RJ45 section, crystal/REFCLK circuitry, and related strap/pull\nresistors. Series 33 Ω resistors are used on selected RMII and\nclock lines as source termination to improve signal integrity.\nThey are not strictly required at 10/100 Mbps but help reduce\nringing and reflections when placed close to the driver.\n\nThe MODE[2:0] configuration straps are tied to VDDIO to select\nthe default operating mode. These pins are latched at reset to\nconfigure features such as auto-negotiation and advertised\ncapabilities.\n\nThe RXER pin is multiplexed with the PHYAD0 strap. Tying this\nstrap high sets the PHY hardware SMI address to 1 after reset.\n\nAll TX and RX traces between the PHY and RJ45 must be routed\nas matched differential pairs with approximately 100 Ω\ndifferential impedance. Trace lengths should be matched and\nunnecessary stubs or vias should be avoided."
+		(exclude_from_sim no)
+		(at 153.162 70.866 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "d7ade7a7-9109-4af9-9c29-cd8132f0bb68")
+	)
+	(text "Ethernet"
+		(exclude_from_sim no)
+		(at 154.178 46.482 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+				(color 219 46 11 1)
+			)
+			(justify left)
+		)
+		(uuid "ea8ef148-a319-4cdb-b038-f3c3a07d03df")
+	)
+	(text "STM32 Pinout"
+		(exclude_from_sim no)
+		(at 154.178 106.172 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+				(color 219 46 11 1)
+			)
+			(justify left)
+		)
+		(uuid "f64afad7-37bb-49ed-ad51-c88202f8deec")
+	)
+)
