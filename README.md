@@ -23,7 +23,7 @@ The whole design is explained step by step, from the schematic to the PCB layout
 
 <div align="center">
 <a href="https://youtu.be/tD5FhxQOqb8">
-  <img src="images/video-thumbnail.jpg" alt="Watch the SPIDER design walkthrough on YouTube" width="70%">
+  <img src="video-thumbnail.png" alt="Watch the SPIDER design walkthrough on YouTube" width="70%">
 </a>
 <br>
 <sub>▶️ Click the image to watch on YouTube</sub>
@@ -49,8 +49,8 @@ The whole design is explained step by step, from the schematic to the PCB layout
 <div align="center">
 <table>
   <tr>
-    <td align="center"><img src="images/spider-top.jpg" alt="SPIDER top side" width="100%"><br><sub>Top side</sub></td>
-    <td align="center"><img src="images/spider-bottom.jpg" alt="SPIDER bottom side" width="100%"><br><sub>Bottom side</sub></td>
+    <td align="center"><img src="spider-top.JPG" alt="SPIDER top side" width="100%"><br><sub>Top side</sub></td>
+    <td align="center"><img src="spider-bottom.JPG" alt="SPIDER bottom side" width="100%"><br><sub>Bottom side</sub></td>
   </tr>
 </table>
 </div>
@@ -68,8 +68,8 @@ The whole design is explained step by step, from the schematic to the PCB layout
 
 ## 📄 Documentation
 
-- [Schematic (PDF)](docs/Schematic.pdf)
-- [PCB layout (PDF)](docs/PCB.pdf)
+- [Schematic (PDF)](Schematic.pdf)
+- [PCB layout (PDF)](PCB.pdf)
 
 ## 🤝 Sponsor
 
